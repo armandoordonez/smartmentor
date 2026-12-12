@@ -8,7 +8,7 @@
 # un solo origen, un nodo de caché que sirve un contenido malo de forma estable (se vio en la CI de GitHub:
 # el mismo hash equivocado en tres intentos seguidos) hacía fallar el build sin remedio. El checksum no se
 # relaja: un archivo distinto no entra.
-FROM liquibase/liquibase:5.0.4
+FROM liquibase/liquibase:5.0.5
 
 # postgresql-42.7.13.jar: SHA-1 a6e1bd21b412d6ffb3df23cd13d507bc2cc9e37d (coincide con el publicado por Maven Central).
 ARG PG_DRIVER_VERSION=42.7.13
